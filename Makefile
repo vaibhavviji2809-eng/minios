@@ -12,7 +12,7 @@ ASFLAGS32 := -f elf32
 ASFLAGS64 := -f elf64
 LDFLAGS := -T boot/linker.ld -nostdlib
 
-CPP_SOURCES := $(shell find kernel arch memory scheduler syscall fs drivers shell libc -name '*.cpp')
+CPP_SOURCES := $(shell find kernel arch memory scheduler syscall fs drivers shell libc loader ipc net smp graphics benchmarks -name '*.cpp')
 ASM32_SOURCES := boot/boot.asm boot/gdt.asm boot/idt.asm
 ASM64_SOURCES := scheduler/context_switch.asm
 
