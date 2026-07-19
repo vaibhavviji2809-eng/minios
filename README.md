@@ -24,6 +24,7 @@ Source code is grouped by subsystem:
   kernel subsystems.
 - `loader/` contains the ELF parser and executable loader.
 - `ipc/`, `net/`, `smp/`, `graphics/`, and `benchmarks/` contain advanced phase scaffolds.
+- `drivers/driver_manager.cpp` contains the dynamic driver registry starter.
 - `user/` contains starter user-space programs.
 - `libc/` contains freestanding C/C++ runtime helpers.
 - `docs/` tracks phase notes.

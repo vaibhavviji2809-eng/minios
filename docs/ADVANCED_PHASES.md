@@ -24,6 +24,8 @@ Milestone: handle not-present page faults by allocating and mapping pages lazily
 Files:
 
 - `memory/virtual.cpp`
+- `memory/cow.cpp`
+- `scheduler/process.cpp`
 
 Milestone: mark forked pages read-only, track page references, and copy only on
 write faults.
@@ -37,6 +39,8 @@ Files:
 Milestone: move from round-robin toward priority queues and a multilevel
 feedback queue.
 
+Current starter: three fixed run queues with promotion and demotion hooks.
+
 ## Phase 5: MiniFS
 
 Files:
@@ -46,6 +50,9 @@ Files:
 
 Milestone: implement a custom filesystem with a superblock, block bitmap, inode
 bitmap, and inode table.
+
+Current starter: journal record creation, commit records, checksums, and replay
+validation hooks.
 
 ## Phase 6: IPC
 
@@ -67,6 +74,8 @@ Files:
 - `net/arp.cpp`
 - `net/ipv4.cpp`
 - `net/icmp.cpp`
+- `net/udp.cpp`
+- `net/tcp.cpp`
 
 Milestone: send and receive ICMP echo packets in QEMU.
 
@@ -110,6 +119,9 @@ Files:
 
 Milestone: execute applications through the loader and syscall boundary instead
 of kernel-only calls.
+
+Current starter: `arch/x86_64/user_mode.cpp` documents the future `iretq`
+transition point.
 
 ## Phase 12: Graphics
 

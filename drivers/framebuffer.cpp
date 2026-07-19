@@ -59,3 +59,10 @@ void print(const char* text) {
     }
 }
 }
+
+namespace drivers {
+bool framebuffer_init() {
+    console::clear();
+    return true;
+}
+}

@@ -27,13 +27,18 @@ are placeholders that should be completed one phase at a time.
 - [x] ELF loader module split
 - [x] Demand paging and copy-on-write hooks
 - [x] Priority scheduler starter
+- [x] MLFQ run queue starter
 - [x] MiniFS module split
+- [x] MiniFS journal and recovery starter
 - [x] IPC module split
 - [x] Network stack module split
+- [x] UDP and TCP module starters
 - [x] SMP module split
 - [x] VFS mount interface starter
 - [x] Expanded shell command list
 - [x] User-space runtime starter
+- [x] User-mode transition starter
+- [x] Dynamic driver registration starter
 - [x] Graphics module split
 - [x] Benchmark suite starter
 - [x] Emulator support notes
@@ -50,11 +55,16 @@ are placeholders that should be completed one phase at a time.
 - [ ] Interactive shell input
 - [ ] Real ELF user-mode execution
 - [ ] Demand page allocation from the physical page allocator
-- [ ] Real copy-on-write page refcounts
+- [ ] Real copy-on-write page refcounts backed by physical frames
 - [ ] Multilevel feedback queue scheduler
 - [ ] MiniFS block and inode bitmap persistence
+- [ ] Durable MiniFS journal replay
 - [ ] Working pipe/socket/message queue syscalls
 - [ ] ICMP ping over a virtual NIC
+- [ ] UDP packet receive path
+- [ ] TCP handshake state machine
+- [ ] Ring 3 syscall return path
+- [ ] Driver probe and unload lifecycle
 - [ ] Application processor startup
 - [ ] Mouse and simple GUI
 - [ ] Benchmark measurements wired to timers
